@@ -1,4 +1,4 @@
-# 🛡️ EasyGuard: Zero-Day Vulnerability Prediction using AI
+ # 🛡️vulnscan: Zero-Day-Attack-Prediction-through- AI
 
 ## Project Explanation & Technical Documentation
 
@@ -18,7 +18,7 @@
 
 ## 🎯 Project Overview
 
-**EasyGuard** is an AI-powered code security scanner that predicts potential zero-day vulnerabilities in source code before they are discovered and exploited by attackers.
+**VulnScan** is an AI-powered code security scanner that predicts potential zero-day vulnerabilities in source code before they are discovered and exploited by attackers.
 
 ### What Makes It Special?
 - **Proactive Detection**: Finds vulnerabilities before they become known CVEs
@@ -278,12 +278,6 @@ python app.py
 | CWE-416 | Use After Free | C, C++ |
 | CWE-134 | Format String | C, C++ |
 | CWE-328 | Weak Cryptography | Go, Python |
-
----
-
-## 👨‍💻 Created By
-
-**Kavi** - Cyber Security Researcher
 
 ---
 

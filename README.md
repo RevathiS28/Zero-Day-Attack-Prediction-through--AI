@@ -1,12 +1,9 @@
-# 🛡️ EasyGuard - AI-Powered Code Security Scanner
-
+# 🛡️vulnscan: Zero-Day-Attack-Prediction-through- AI
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![Flask](https://img.shields.io/badge/Flask-3.0+-green.svg)
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
-![AI Powered](https://img.shields.io/badge/AI-Powered-purple.svg)
-![Created by](https://img.shields.io/badge/Created%20by-Kavi-ff69b4.svg)
+
 
 **An AI-powered system to predict potential zero-day vulnerabilities in source code before they are discovered and exploited.**
 
@@ -75,7 +72,7 @@ Identifies **20+ vulnerability patterns** including:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/Zero-Day-Attack-Prediction-using-AI.git
+git clone https://github.com/yourusername/Zero-Day-Attack-Prediction-through-AI.git
 cd Zero-Day-Attack-Prediction-using-AI
 
 # Install dependencies
@@ -248,11 +245,6 @@ Contributions are welcome! Here's how to get started:
 
 ---
 
-## 📜 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
 
 ## 📚 References
 
@@ -265,7 +257,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 <div align="center">
 
-**Created with ❤️ by Kavi**
+
 
 Made for the security community
 
